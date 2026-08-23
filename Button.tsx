@@ -1,6 +1,7 @@
 import type { MouseEventHandler } from "react";
+import LiquidGlass from "./LiquidGlass";
 
-export default function Button({ children, margin, onClick, color, type, variant }: { children?: React.ReactNode; margin: number; onClick?: MouseEventHandler<HTMLButtonElement>; color?: string; type?: any; variant?: "capsule" | "regular"; }) {
+export function Button({ children, margin, onClick, color, type, variant }: { children?: React.ReactNode; margin: number; onClick?: MouseEventHandler<HTMLButtonElement>; color?: string; type?: any; variant?: "capsule" | "regular"; }) {
     const colors: {
         blue: string;
         red: string;
@@ -24,4 +25,12 @@ export default function Button({ children, margin, onClick, color, type, variant
             </button>
         </>
     )
+}
+
+export function GlassButton({ children, containerClassname, type, onClick, className }: any) {
+    return <button type={type} onClick={onClick} className={`transition-all duration-500 ease-in-out active:scale-120 ${containerClassname}`}>
+        <LiquidGlass className={`w-fit h-fit p-1.5 flex justify-center rounded-full items-center ${className}`}>
+            {children}
+        </LiquidGlass>
+    </button>;
 }
