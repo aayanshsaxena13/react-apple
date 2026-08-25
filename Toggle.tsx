@@ -58,6 +58,8 @@ export default function Toggle({
                         transition-all duration-300
                         ease-[cubic-bezier(0.34,1.56,0.64,1)]
                         peer-checked:translate-x-6
+                        active:scale-130
+                        peer-checked:scale-100
 
                         before:absolute
                         before:inset-0
