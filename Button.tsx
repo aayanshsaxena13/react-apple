@@ -3,7 +3,7 @@ import LiquidGlass from "./LiquidGlass";
 
 export function Button({ children, margin, onClick, color, type }: { children?: React.ReactNode; margin?: number; onClick?: MouseEventHandler<HTMLButtonElement>; color?: string; type?: any; }) {
     return (
-        <button onClick={onClick} type={type} className="px-2 py-0.5 rounded-lg font-semibold transition-all duration-200 ease-in-out hover:brightness-75 w-full" style={{
+        <button onClick={onClick} type={type} className="px-2 py-0.5 rounded-xl font-semibold transition-all duration-200 ease-in-out hover:brightness-75 w-full" style={{
             margin: margin ?? 0,
             fontSize: "12pt",
             backgroundColor: color ?? "dodgerblue",
