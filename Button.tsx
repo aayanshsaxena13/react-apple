@@ -13,9 +13,15 @@ export function Button({ children, margin, onClick, color, type }: { children?: 
     )
 }
 
-export function GlassButton({ children, containerClassname, type, onClick, className }: any) {
-    return <button type={type} onClick={onClick} className={`transition-all duration-500 ease-in-out active:scale-120 ${containerClassname}`}>
-        <LiquidGlass className={`w-fit h-fit p-1.5 flex justify-center rounded-full items-center ${className}`}>
+export function GlassButton({ children, containerClassname, type, onClick, className }: {
+    children?: React.ReactNode;
+    containerClassname?: string;
+    type?: any;
+    onClick?: (e?: any) => void;
+    className?: string;
+}) {
+    return <button type={type} onClick={onClick} className={`w-full transition-all duration-500 ease-in-out active:scale-120 ${containerClassname}`}>
+        <LiquidGlass className={`px-2 py-0.5 flex justify-center rounded-full items-center ${className}`}>
             {children}
         </LiquidGlass>
     </button>;
