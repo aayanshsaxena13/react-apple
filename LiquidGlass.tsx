@@ -12,6 +12,8 @@ export default function LiquidGlass({ children, className }: {
         ease-in-out
         active:shadow-lg
         active:shadow-white/10
+        focus:shadow-lg
+        focus:shadow-white/10
  ${className}`
         }>
             {children}
