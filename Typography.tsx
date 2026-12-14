@@ -13,7 +13,7 @@ export default function Typography({ type, children, color, alignment, margin = 
 
     return (
         <>
-            {type === "heading" ? <h1 style={{ color }} className={`${align[alignment as keyof typeof align]} text-4xl font-extrabold m-${margin}`}>{children}</h1> : <p style={{ color }} className={`${align[alignment as keyof typeof align]} text-[12pt] font-medium m-${margin}`}>{children}</p>}
+            {type === "heading" ? <h1 style={{ color }} className={`${align[alignment as keyof typeof align]} text-[28pt] font-extrabold m-${margin}`}>{children}</h1> : <p style={{ color }} className={`${align[alignment as keyof typeof align]} text-[12pt] m-${margin}`}>{children}</p>}
         </>
     )
 }

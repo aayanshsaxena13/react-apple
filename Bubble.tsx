@@ -13,14 +13,19 @@ export default function Bubble({ children, color, role }: {
         "purple": "bg-purple-500",
         "yellow": "bg-amber-500",
         "sky": "bg-sky-500",
-        "gray": "bg-gray-200"
+        "gray": "bg-gray-200",
+        "black": "bg-black"
     };
 
     return (
         <>
-            {role === "user-sent" ? <div className={`${colorsMap[color as keyof typeof colorsMap]} rounded-tl-lg py-1 px-2 rounded-b-lg min-w-28 max-w-100 m-2 shadow-sm shadow-slate-600/45`}>
+            {role === "user-sent" ? <div style={{
+                overflowWrap: "anywhere"
+            }} className={`${colorsMap[color as keyof typeof colorsMap]} self-end rounded-tl-lg py-1 px-2 rounded-b-lg min-w-28 max-w-100 m-2 shadow-sm shadow-slate-600/45`}>
                 {children}
-            </div> : <div className={`${colorsMap[color as keyof typeof colorsMap]} rounded-tr-lg py-1 px-2 rounded-b-lg min-w-28 max-w-100 m-2 shadow-sm shadow-slate-600/45`}>
+            </div> : <div style={{
+                overflowWrap: "anywhere"
+            }} className={`${colorsMap[color as keyof typeof colorsMap]} self-start rounded-tr-lg py-1 px-2 rounded-b-lg min-w-28 max-w-100 m-2 shadow-sm shadow-slate-600/45`}>
                 {children}
             </div>}
         </>
